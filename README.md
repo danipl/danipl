@@ -199,11 +199,11 @@ By optimizing token usage, developers can maximize the effectiveness of their AI
 
 This is particularly important for large-scale projects or when working with limited budgets.
 
-| Tool                                                  | Purpose                   | Why                                                                                                                                     |
-|-------------------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| [Rtk-ai](https://github.com/rtk-ai/rtk)               | Input tokens cleaning     | Optimizes input tokens by removing unnecessary content before sending to AI models, reducing costs and improving performance            |
-| [Caveman](https://github.com/JuliusBrussee/caveman)   | Output tokens performance | Instructs the LLM to use compressed communication patterns, reducing token usage while preserving information quality                   |
-| [Codegraph](https://github.com/colbymchenry/codegraph) | Codebase knowledge graph | Pre-indexes symbols, call graphs, and imports, replacing expensive grep/read discovery loops (~47% fewer tokens, ~58% fewer tool calls) |
+| Tool                                                   | Purpose                   | Why                                                                                                                                     |
+|--------------------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| [Rtk-ai](https://github.com/rtk-ai/rtk)                | Input tokens cleaning     | Optimizes input tokens by removing unnecessary content before sending to AI models, reducing costs and improving performance            |
+| [Caveman](https://github.com/JuliusBrussee/caveman)    | Output tokens performance | Instructs the LLM to use compressed communication patterns, reducing token usage while preserving information quality                   |
+| [Codegraph](https://github.com/colbymchenry/codegraph) | Codebase knowledge graph  | Pre-indexes symbols, call graphs, and imports, replacing expensive grep/read discovery loops (~47% fewer tokens, ~58% fewer tool calls) |
 
 #### LSP Integration — Static Analysis as a Safety Net
 
@@ -213,7 +213,8 @@ and API misuse, directly from the language's own compiler or analyzer.
 
 **Why it matters:** AI agents are fundamentally pattern matching engines, they produce syntactically correct code that
 may still violate type contracts or break existing references. LSP catches these structural issues immediately,
-complementing the semantic checks that tests provide. It's the fastest feedback loop available for no builds, no tests run,
+complementing the semantic checks that tests provide. It's the fastest feedback loop available for no builds, no tests
+run,
 just instant compiler-level validation.
 
 ### 🤝 AI-Assisted Team Collaboration
@@ -509,7 +510,7 @@ remain so, while it grows at its own rhythm.
 |------------------|---------------------------------------|
 | **Organization** | IriusRisk                             |
 | **Role**         | Staff Platform & Release Engineer     |
-| **Duration**     | December 2022 – Present               |
+| **Duration**     | December 2022 – May 2026              |
 | **Location**     | Remote / Zaragoza, Spain              |
 | **Status**       | ✅ Completed — Platform Transformation |
 | **Relevance**    | ⭐⭐⭐⭐⭐                                 |
@@ -527,106 +528,75 @@ remain so, while it grows at its own rhythm.
 
 **📍 The Context**
 
-IriusRisk was experiencing a high growth rate, with a 200% YoY ARR increase. The company was expanding rapidly, but
-DevEx, especially the release process, had become a critical bottleneck, causing delays, service quality issues, and
-customer dissatisfaction.
-
-The company reached out with a critical first mandate, fix the software delivery process as quickly as possible to serve
-world-class customers by improving Deployment Frequency and Lead Time to Change, while elevating the DevEx of a software
-engineering team that was starting from a greenfield state.
+IriusRisk was experiencing rapid growth with a 200% YoY ARR increase, making software delivery pipelines and release
+processes a critical organizational bottleneck. Recruited as a one-man army to spearhead a greenfield platform
+transformation, reduce lead time to change, and eliminate operational dependency between engineering squads and DevOps.
 
 **🎯 Why I Was Chosen**
 
-IriusRisk specifically sought me out for this critical transformation because they needed someone who could deliver
-results under pressure, not just design solutions. My track record at Adidas, earning the reputation as "the one
-engineer to go for getting things done", combined with proven experience in **release automation**,
-**platform engineering** (Kubernetes, CI/CD, DevEx), and **enterprise-scale transformations** made me the ideal
-candidate to tackle their bottleneck.
+The company was scaling fast but had no platform layer and no proper DevEx. Releases and hotfixes carried massive
+friction, DORA metrics were in poor shape, and engineering velocity was suffering as a direct result. IriusRisk needed
+someone who could build the delivery backbone from scratch while keeping releases moving during the transformation.
 
-They needed a one-man army who could execute strategically while maintaining operational excellence, and my background
-at New Relic and Adidas demonstrated exactly that capability.
+My track record at Adidas, combined with hands-on experience in release automation, CI/CD modernization, and
+enterprise-scale engineering work, made me the right fit for a role that required strategic thinking and autonomous
+execution while moving fast.
 
-**⚔️ The Challenge**
+By the time I left, the shift was measurable, the release performance metrics panel within the Accelerate framework went
+from among the worst to one of the best. Once the release platform stabilized, I shifted focus toward the broader IDP to
+improve DevEx for developers and other stakeholders across the organization. That work was interrupted by the massive
+layoffs following the company acquisition, but the foundation was already in place, it was the beginning of one of my 
+most special personal projects listed above.
 
-When I arrived, releases were a **4-week ordeal** requiring a lot of manual actions, dozens of Git operations across
-multiple repositories, complex Jira ticket management, and mandatory CAB meetings with wide attendance.
+### 🏗️ Core Achievements by IDP Layer
 
-- Tech Leads spent days on code freezes, manually propagating dependencies.
-- The legacy GoCD instance had become a bottleneck.
-- Development teams couldn't manage their own pipelines, creating critical DevOps dependency.
+#### 1. Developer Portal (Developer Interface)
 
-Operating as a **one-man army**, I executed a long-term strategic roadmap while maintaining release success rates during
-the transformation.
+**Centralized IDP Web Portal:** Engineered a custom web portal to orchestrate the complete software release lifecycle
+across all repositories and services. Integrated Git historical data and Jira to automatically manage release branches,
+maintain a real-time version catalog, and generate deterministic release notes from raw commits.
 
-### 🏗️ What I Built
+**Service Catalog & Ephemeral Environments:** Architected the technical roadmap for a self-service catalog and ephemeral
+sandbox environments. Designed this framework to support the organization's migration from a monolithic single-tenant
+application to a multi-tenant microservices architecture, securing isolated, on-demand testing environments for both
+human developers and agentic coding workflows.
 
-**1. Release Automation — "Release Services"**
+#### 2. Orchestration Layer (Platform Control Plane)
 
-Developed a comprehensive tool automating the entire release orchestration:
+**Automated Governance & Release Management:** Programmed the IDP to fully govern the administrative release pipeline,
+eliminating manual overhead by auto-generating release tickets, tracking cross-service dependencies, and surfacing
+pre-CAB vulnerability and configuration warnings.
 
-* All Git actions (branching, tagging) across repositories
-* Jira ticket creation and release note drafting
-* Cross-repository dependency management
+**Shift-Left CAB Transformation:** Redesigned the Change Advisory Board (CAB) gate by shifting artifact compilation,
+testing, and staging validation prior to the review meeting. Transformed the CAB from a operational complex step into a
+high-certainty and simple business confirmation step.
 
-**Impact:** Release orchestration from **~4 hours to ~5 minutes**. Manual interactions from **hundreds of steps to <10
-clicks**.
+#### 3. Integration Layer (Delivery Engine)
 
-**2. Release Lifecycle Transformation**
+**Workflow Standardization:** Directed the organizational migration from a fragile, custom git branching model to
+standardized Trunk-Based Development and Release Flow strategies. Achieved 100% adoption across all engineering teams,
+eliminating git friction and streamlining long-term support (LTS) maintenance.
 
-Established the Release Squad from scratch, enforcing **Trunk-Based Development** and **Release Flow** strategies:
+**Pipeline Architecture:** Designed and deployed V2 (custom) Docker Agents and unified Bitbucket pipeline templates.
+Reached 100% repository adoption by abstracting complex release integrations into standard configurations, accelerating
+new project bootstrapping and creating a single point of evolution for platform features.
 
-* Replaced complex legacy git branch strategies with simplified workflows
-* Eliminated LTS friction—onboarding new LTS versions from **days to 1 minute**
-* Streamlined Change Advisory Board (CAB)—transformed from bottleneck to high-certainty confirmation step
+**Release Automation:** Wiped out manual version management and automated SemVer 2.0 dependency propagation via the V2 (
+custom) Docker Agents. Shrunk the end-to-end release lifecycle from 4 weeks to 1 day, returning 100% of the operational
+capacity previously spent by Tech Leads on release cycles.
 
-**Impact:** Full release lifecycle from **4 weeks to 1 day**. Hotfixes delivered in hours. Received **financial award**
-for impact.
+#### 4. Infrastructure & Resources (Underlying Infra)
 
-**3. CI/CD Modernization — GoCD to Bitbucket Pipelines**
+**FinOps & Elastic Infrastructure:** Architected a highly elastic, self-hosted Bitbucket runner cluster on AWS EKS using
+Karpenter. Configured the infrastructure to scale dynamically from zero nightly to thousands of concurrent agents during
+peak daily hours, slashing CI/CD compute costs by 40% compared to vendor cloud alternatives.
 
-Led migration from legacy GoCD to Bitbucket Pipelines:
+**Platform Observability & Intelligence:** Defined the platform strategy for standardized telemetry and dimensional
+metrics. Built multi-layer observability dashboards tracking specific pipeline failure modes, allowing development teams
+to precisely locate friction points, target technical debt, and reduce production defect rates.
 
-* Executed POC, designed standardized pipelines across all repositories
-* Collaborated with DevOps to implement self-hosted autoscaling solution (cost minimization)
-* Decommissioned legacy GoCD environment
-
-**Impact:** Development teams gained **full autonomy** over their CI/CD workflows. Eliminated DevOps dependency.
-Increased DevOps capacity by removing legacy plugin maintenance.
-
-**4. Docker Agents Architecture (V1 → V2)**
-
-* **V1:** Encapsulated tooling for Java build/publish operations, ensuring consistent build environments
-* **V2:** Strategic two-layer architecture—base layer (common tooling, business logic) + tech-specific layer (Java,
-  Node, Python)
-
-**Impact:** Standardized pipeline execution across the entire organization regardless of technology stack. Drastically
-increased project bootstrapping speed. Single point of evolution for platform capabilities.
-
-**5. Developer Experience Acceleration**
-
-* Pipeline templates reducing project bootstrapping from **days to hours**
-* Automated dependency propagation—Tech Leads no longer manually execute builds or library upgrades
-* Self-service capabilities eliminating operational burden
-
-**Impact:** Returned valuable capacity to Tech Leads. Reduced code propagation time from **days to minutes**.
-Significantly decreased Time to Market (TTM).
-
-**6. Observability & Governance**
-
-* Designed foundational principles for engineering standards and observability (o11y) strategy
-* Implemented DORA metrics dashboards for business visibility
-* Streamlined CAB processes to facilitate faster decision-making
-
-**The Future: DevEx for Humans and AI Agents**
-
-**Ephemeral Sandboxes Environment (Q2 2026):**
-
-Before the ThreatModeler acquisition, I led the vision for ephemeral sandboxes aligned with the coming multi-tenant
-scenario. As platform complexity grows with more microservices, developers, and incipient **agentic coding systems**,
-need isolated environments to check, test, and share progress with stakeholders.
-
-This homemade vision has been a critical point shaping my mission: **creating the best DevEx for developers and AI
-agentic coding systems**.
+**Infrastructure Governance:** Maintained and extended multi-cluster Infrastructure as Code (Terraform) repositories,
+enforcing secure remote state locks and predictable environment provisioning.
 
 **📚 What This Role Taught Me**
 
@@ -637,9 +607,8 @@ while reducing cognitive load**.
 Working as a one-man army at the very beginning taught me to prioritize ruthlessly, execute strategically, and always
 connect technical decisions to business outcomes.
 
-The for never-coming ephemeral sandboxes initiative represented my belief that, aside for the developer and other
-stakeholders experience, **DevEx must evolve beyond human developers**, preparing for the present, where AI agents are
-becoming first-class citizens in the development workflow.
+The ephemeral sandboxes initiative represented my belief that **DevEx must evolve beyond human developers**, preparing
+for a present where AI agents are becoming first-class citizens in the development workflow.
 
 ---
 
