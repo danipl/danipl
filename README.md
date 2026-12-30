@@ -12,7 +12,17 @@
 ![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-o11y-C8C8C8?style=for-the-badge&logo=opentelemetry&logoColor=black)
 
-**Building the AI Product Harness & Internal AI Platforms at Enterprise Scale**
+**AI Platform & Agentic SDLC Tooling**
+
+![LiteLLM](https://img.shields.io/badge/LiteLLM-AI%20Gateway-4F46E5?style=for-the-badge)
+![Envoy](https://img.shields.io/badge/Envoy-Ingress%20Gateway-AC6199?style=for-the-badge&logo=envoyproxy&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-Model%20Serving-3B82F6?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-Agent%20Protocol-111827?style=for-the-badge)
+![OpenSpec](https://img.shields.io/badge/OpenSpec-SDLC%20Plans-3FB950?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-Agentic%20SDLC-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-V2%20Plugins-2F81F7?style=for-the-badge)
+
+**Software Engineering at Enterprise Scale**
 
 ![Java](https://img.shields.io/badge/Java-Expert-007396?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Comfortable-3776AB?style=for-the-badge&logo=python&logoColor=white)
