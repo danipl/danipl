@@ -575,6 +575,7 @@ than a rewrite.
 | **Location**           | Remote / Zaragoza, Spain                                            |
 | **Status**             | 🟢 Active — Growing at its own pace                                 |
 | **YouTube**            | [@FinancialBreaker](https://www.youtube.com/@FinancialBreaker)      |
+| **TikTok**             | [@financialbreaker](https://www.tiktok.com/@financialbreaker)       |
 | **Personal Relevance** | ⭐⭐                                                                  |
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat&logo=fastapi&logoColor=white)
@@ -585,6 +586,7 @@ than a rewrite.
 ![Unsloth](https://img.shields.io/badge/Unsloth-LLM%20Fine--Tuning-00B4D8?style=flat)
 ![vLLM](https://img.shields.io/badge/vLLM-Model%20Serving-3B82F6?style=flat)
 ![YouTube](https://img.shields.io/badge/YouTube-@FinancialBreaker-FF0000?style=flat&logo=youtube&logoColor=white)
+![TikTok](https://img.shields.io/badge/TikTok-@financialbreaker-000000?style=flat&logo=tiktok&logoColor=white)
 
 ### 📍 The Context
 
@@ -602,7 +604,7 @@ math behind every financial decision with anyone willing to learn. It carries th
 * **MongoDB Persistence:** Flexible document store for content, tools, and user interactions
 * **Private Network Architecture:** All services deployed in isolated Hetzner private networks, behind a proxy handling
   load balancing and self-signed certificates — security by design, not by cloud vendor abstraction
-* **YouTube Channel ([`@FinancialBreaker`](https://www.youtube.com/@FinancialBreaker)):** Built through the evolution of
+* **YouTube & TikTok Channels ([`@FinancialBreaker`](https://www.youtube.com/@FinancialBreaker) · [`@financialbreaker`](https://www.tiktok.com/@financialbreaker)):** Built through the evolution of
   my **video AI factory/harness**, which is in constant evolution — applying the same AI-harness automation mindset to
   video production.
 
@@ -610,7 +612,8 @@ math behind every financial decision with anyone willing to learn. It carries th
 
 * **Content Growth:** Deepening the catalog of financial literacy resources for non-experts
 * **Video AI Factory/Harness:** Continuing to evolve the automated video production pipeline powering
-  [`@FinancialBreaker`](https://www.youtube.com/@FinancialBreaker) — slow pace, no pressure, but consistent
+  [`@FinancialBreaker`](https://www.youtube.com/@FinancialBreaker) and
+  [`@financialbreaker`](https://www.tiktok.com/@financialbreaker) — slow pace, no pressure, but consistent
 * **AI Lab:** Fine-tuned SLMs (via Unsloth, served through vLLM) will power new tools and intelligent features
 
 ### 💡 Why This Matters
