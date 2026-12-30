@@ -3,22 +3,23 @@
 
 # 👋 Hi, Daniel here!
 
-### **Platform Engineer & DevEx Specialist**
+### **AI Platform Engineer & DevEx Architect**
 
-![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-K8s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitOps](https://img.shields.io/badge/ArgoCD-GitOps-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-Package%20Manager-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-GitOps-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-o11y-C8C8C8?style=for-the-badge&logo=opentelemetry&logoColor=black)
 
-**Specialized in Software Engineering at Enterprise Scale**
+**Building the AI Product Harness & Internal AI Platforms at Enterprise Scale**
 
 ![Java](https://img.shields.io/badge/Java-Expert-007396?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Confortable-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Comfortable-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-Learner-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 ![Spring](https://img.shields.io/badge/Spring-Expert-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-Confortable-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Comfortable-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Echo](https://img.shields.io/badge/Echo-Learner-00ADD8?style=for-the-badge&logo=echo&logoColor=white)
 
 📍 Zaragoza, Spain &nbsp;|&nbsp; 🏢 IriusRisk • Adidas • New Relic &nbsp;|&nbsp;
@@ -44,8 +45,19 @@ e-commerce sites and digital tools for clients. Over two decades later, after wo
 like **IriusRisk**, **Adidas**, and **New Relic**, I've evolved from designing and writing distributed systems to
 designing the platforms that power them.
 
-Today I build ecosystems that reduce cognitive load and automate the boring
-stuff, so engineering teams can focus on delivering value instead of fighting with technological friction.
+Today I'm pivoting into **AI Platform Engineering**, focusing on two complementary pillars that reflect where I believe
+the industry is heading:
+
+1. **The AI Product Harness** — automating the Software Development Lifecycle (SDLC) with AI capabilities, human-in-the-loop
+   gates, and business orchestrators like **OpenClaw**. [`sdlc-skills`](https://github.com/danipl/sdlc-skills) is part of
+   this vision: *AI executes; you define and you evaluate.*
+2. **The AI Platform** — operating internal AI capabilities as production-grade Kubernetes infrastructure through declarative
+   GitOps, hybrid inference, FinOps, governance, and end-to-end observability.
+   [`ai-platform-gitops`](https://github.com/danipl/ai-platform-gitops) is part of this vision.
+
+Alongside that core pivot, I build **personal products** and **community open-source tools** — from agentic developer
+utilities like [`opencode-jev`](https://github.com/danipl/opencode-jev) to modular audio plugins like
+[`wvzz-vst-bundle`](https://github.com/danipl/wvzz-vst-bundle).
 
 If I had to choose one testimonial from the thousands of interactions throughout my career, I would highlight this one
 by one of my line managers at Adidas.
@@ -104,7 +116,8 @@ This practice keeps my problem-solving muscles sharp while leveraging AI for the
 ### 🔄 My Delivery Workflow
 
 Working in this new AI era requires a disciplined three-phase approach. The trap many fall into is accepting "working
-output" without questioning the structural cost.
+output" without questioning the structural cost. I've codified this workflow into an open-source suite of agent skills,
+**[sdlc-skills](https://github.com/danipl/sdlc-skills)**, as part of the broader **AI Product Harness** vision.
 
 #### 📋 Phase 1: Specification & Definition
 
@@ -224,8 +237,9 @@ bootstraps implementations from the very beginning—coding the solution and ope
 
 <img src="./media/workflow/Agentic%20AI%20Code%20Assistance.png" alt="Agentic AI Assistance" height="400" style="display: block; margin: 0 auto;">
 
-Communication happens through a **Telegram channel**, where **OpenClaw** (my AI assistant system) uses a Telegram bot
-that all collaborators in the group can use to interact with the AI.
+Communication happens through a **Telegram channel**, where **OpenClaw** (my AI business orchestrator — another building
+block of the **AI Product Harness**) uses a Telegram bot that all collaborators in the group can use to interact with
+the AI.
 
 <img src="./media/workflow/Telegram%20OpenClaw.png" alt="Telegram OpenClaw" height="400" style="display: block; margin: 0 auto;">
 
@@ -254,6 +268,104 @@ I need to get in the loop; and a few times, start from scratch.
 ---
 
 ## 🏗️ What I'm Building
+
+My current work is organized around my **career pivot to AI Platform Engineering** (two core pillars), plus **community
+open-source tools** and **personal products & active labs**.
+
+---
+
+### 🎯 Core Focus: AI Platform Engineering Pivot
+
+The future of software engineering organizations depends on solving two problems together: **how teams build software
+with AI** (the product harness) and **how companies run AI safely at scale** (the platform).
+
+| Pillar | Repository | Core Idea |
+|---|---|---|
+| **AI Product Harness** | [`danipl/sdlc-skills`](https://github.com/danipl/sdlc-skills) | Automate the SDLC with AI agents while keeping human judgment at the gates (*Define → Execute → Evaluate*) |
+| **AI Platform** | [`danipl/ai-platform-gitops`](https://github.com/danipl/ai-platform-gitops) | Operate internal AI capabilities on Kubernetes with declarative GitOps, FinOps, and end-to-end o11y |
+
+#### 🧩 [sdlc-skills](https://github.com/danipl/sdlc-skills) — AI Product Harness (Automated SDLC)
+
+[![npm](https://img.shields.io/npm/v/sdlc-skills?style=flat&logo=npm)](https://www.npmjs.com/package/sdlc-skills)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/danipl/sdlc-skills/blob/main/LICENSE)
+[![Skills](https://img.shields.io/badge/skills-13-8250df.svg?style=flat)](https://github.com/danipl/sdlc-skills#skills)
+[![OpenSpec](https://img.shields.io/badge/plans-OpenSpec-3fb950?style=flat)](https://github.com/Fission-AI/OpenSpec)
+
+> **AI executes. You define and you evaluate.**
+
+Part of my broader **AI Product Harness** vision — combining SDLC automation skills with business orchestrators like
+**OpenClaw** so teams can ship faster without losing architectural control.
+
+- **Define (you):** `sdlc-grill`, `sdlc-ticket-create`, `sdlc-ticket-research`, `sdlc-ticket-audit`, and planning via
+  [OpenSpec](https://github.com/Fission-AI/OpenSpec) — no code is written until the question and plan are approved.
+- **Execute (AI):** `sdlc-ticket-kickoff`, `sdlc-epic-delivery`, and `wild-frontend-designer` implement, test, and record
+  every decision made along the way.
+- **Evaluate (you):** `sdlc-manual-test`, `sdlc-pr-review`, `sdlc-pr-feedback`, `sdlc-pr-triage`, and `sdlc-release` —
+  gates and critical decisions always stay with humans.
+- **Agent-agnostic:** 13 reusable `SKILL.md` skills for **Claude Code**, **Codex**, **OpenCode**, and any compatible
+  agent, configured once per repo in `.agents/sdlc.yaml`.
+
+#### ☸️ [ai-platform-gitops](https://github.com/danipl/ai-platform-gitops) — Internal AI Platform Reference Architecture
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Native-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![GitOps](https://img.shields.io/badge/GitOps-Declarative-EF7B4D?style=flat&logo=argo&logoColor=white)
+![Observability](https://img.shields.io/badge/o11y-End--to--End-C8C8C8?style=flat&logo=opentelemetry&logoColor=black)
+![FinOps](https://img.shields.io/badge/FinOps-By%20Design-009688?style=flat)
+
+A vendor-neutral, production-grade blueprint for operating **internal company AI capabilities** on Kubernetes — enabling
+developer agents (such as **OpenCode**, **Pi**, and others) to consume company-provided models safely and predictably.
+
+- **Hybrid Inference & Model Serving:** Unified routing and lifecycle management across self-hosted and external
+  foundation model providers.
+- **Agentic Workloads:** Secure, auditable access and execution environments for developer and autonomous tool-using
+  agents.
+- **Governance & FinOps by Design:** Centralized auth, quota enforcement, rate limiting, and cost attribution built in as
+  primitives.
+- **Declarative Operations & o11y:** Git as single source of truth, plus telemetry spanning cluster/GPU utilization,
+  inference latency (TTFT/ITL), agent traces, and token economics.
+- **Decision-driven:** Incremental evolution backed by **Architecture Decision Records (ADRs)** and an accompanying
+  learning guide.
+
+---
+
+### 🌐 Community & Open-Source Products
+
+#### ⚡ [opencode-jev](https://github.com/danipl/opencode-jev) — System-1 Tool Routing for OpenCode
+
+[![npm](https://img.shields.io/npm/v/%40danipl%2Fopencode-jev?style=flat&logo=npm)](https://www.npmjs.com/package/@danipl/opencode-jev)
+[![OpenCode V2](https://img.shields.io/badge/OpenCode-V2-e879f9?style=flat)](https://opencode.ai)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Plugin-3178C6?style=flat&logo=typescript&logoColor=white)](https://github.com/danipl/opencode-jev)
+
+> **Your reasoning model should think about your problem — not about which of twelve tools to call.**
+
+An OpenCode V2 plugin that puts **Jev** (a fast, cheap, calibrated System-1 model) in front of outbound inference
+requests to pick the next tool and trim the `tools` array down to that single tool.
+
+- **Trim, don't pin:** Only shrinks the `tools` array without touching `tool_choice` — always valid even in thinking mode.
+- **Fail-safe by design:** Low confidence, timeouts, or errors pass the original request through untouched.
+- **Gateway-agnostic:** Works with Anthropic Messages (`/v1/messages`), OpenAI Chat Completions, and OpenAI Responses.
+- **Observable:** Live tagged decision log (`apply:` / `bypass:`) for instant visibility.
+
+#### 🎛️ [wvzz-vst-bundle](https://github.com/danipl/wvzz-vst-bundle) — Open-Source Audio Plugin Suite
+
+[![Latest Release](https://img.shields.io/github/v/release/danipl/wvzz-vst-bundle?style=flat&logo=github)](https://github.com/danipl/wvzz-vst-bundle/releases/latest)
+[![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat&logo=c%2B%2B&logoColor=white)](https://en.cppreference.com/w/cpp/20)
+[![JUCE 8](https://img.shields.io/badge/JUCE-8.0-00e676?style=flat)](https://juce.com/)
+[![Formats](https://img.shields.io/badge/Formats-VST3%20%7C%20Standalone-00e5ff?style=flat)](#)
+
+Where my software architecture background meets my passion for **electronic music production**. A modular, open-source
+bundle of VST3 and Standalone audio plugins crafted in modern **C++20** and **JUCE 8** (macOS Universal Binaries).
+
+- **Real-time safe DSP:** Every `processBlock()` is `noexcept`, lock-free, and tested for zero heap allocations on the
+  audio thread.
+- **Analog modeling:** Cytomic ZDF state-variable filters, 4× polyphase IIR oversampling, and 3rd-order Lagrange
+  fractional delays.
+- **Modular architecture:** Reusable `WvZzModules` (`IDSPModule` / `IModuleView`) powering the flagship **WvZz
+  Distortion** multi-stage processor.
+
+---
+
+### 🧪 Personal Products & Active Labs
 
 ### 🏭 SandboxForge | Ephemeral Sandboxes Management Tool
 
