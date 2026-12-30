@@ -20,6 +20,7 @@
 ![MCP](https://img.shields.io/badge/MCP-Agent%20Protocol-111827?style=for-the-badge)
 ![ACP](https://img.shields.io/badge/ACP-Agent%20Protocol-374151?style=for-the-badge)
 ![OpenSpec](https://img.shields.io/badge/OpenSpec%20%2B%20SDLC%20Skills-SDLC%20Harness-3FB950?style=for-the-badge)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-SDLC%20Harness-F59E0B?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-Agentic%20SDLC-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-Agentic%20SDLC-2F81F7?style=for-the-badge)
 ![Antigravity](https://img.shields.io/badge/Antigravity-Agentic%20SDLC-4285F4?style=for-the-badge&logo=google&logoColor=white)
