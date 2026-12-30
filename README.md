@@ -18,9 +18,11 @@
 ![Envoy](https://img.shields.io/badge/Envoy-Ingress%20Gateway-AC6199?style=for-the-badge&logo=envoyproxy&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-Model%20Serving-3B82F6?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Agent%20Protocol-111827?style=for-the-badge)
-![OpenSpec](https://img.shields.io/badge/OpenSpec-SDLC%20Plans-3FB950?style=for-the-badge)
+![ACP](https://img.shields.io/badge/ACP-Agent%20Protocol-374151?style=for-the-badge)
+![OpenSpec](https://img.shields.io/badge/OpenSpec%20%2B%20SDLC%20Skills-SDLC%20Harness-3FB950?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-Agentic%20SDLC-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-V2%20Plugins-2F81F7?style=for-the-badge)
+![OpenCode](https://img.shields.io/badge/OpenCode-Agentic%20SDLC-2F81F7?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-Agentic%20SDLC-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 **Software Engineering at Enterprise Scale**
 
