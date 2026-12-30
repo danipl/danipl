@@ -567,14 +567,15 @@ than a rewrite.
 
 ### 💰 [FinancialBreaker.com](https://www.financialbreaker.com/en/) | Financial Literacy Platform
 
-| Key                    | Value                               |
-|------------------------|-------------------------------------|
-| **Project**            | FinancialBreaker.com                |
-| **Role**               | Creator & Full-Stack Engineer       |
-| **Duration**           | End 2024 – Present                  |
-| **Location**           | Remote / Zaragoza, Spain            |
-| **Status**             | 🟢 Active — Growing at its own pace |
-| **Personal Relevance** | ⭐⭐                                  |
+| Key                    | Value                                                               |
+|------------------------|---------------------------------------------------------------------|
+| **Project**            | FinancialBreaker.com                                                |
+| **Role**               | Creator & Full-Stack Engineer                                       |
+| **Duration**           | End 2024 – Present                                                  |
+| **Location**           | Remote / Zaragoza, Spain                                            |
+| **Status**             | 🟢 Active — Growing at its own pace                                 |
+| **YouTube**            | [@FinancialBreaker](https://www.youtube.com/@FinancialBreaker)      |
+| **Personal Relevance** | ⭐⭐                                                                  |
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat&logo=fastapi&logoColor=white)
 ![ReactJS](https://img.shields.io/badge/ReactJS-Frontend-61DAFB?style=flat&logo=react&logoColor=black)
@@ -583,6 +584,7 @@ than a rewrite.
 ![Hetzner](https://img.shields.io/badge/Hetzner-Infrastructure-D50C2D?style=flat&logo=hetzner&logoColor=white)
 ![Unsloth](https://img.shields.io/badge/Unsloth-LLM%20Fine--Tuning-00B4D8?style=flat)
 ![vLLM](https://img.shields.io/badge/vLLM-Model%20Serving-3B82F6?style=flat)
+![YouTube](https://img.shields.io/badge/YouTube-@FinancialBreaker-FF0000?style=flat&logo=youtube&logoColor=white)
 
 ### 📍 The Context
 
@@ -600,11 +602,15 @@ math behind every financial decision with anyone willing to learn. It carries th
 * **MongoDB Persistence:** Flexible document store for content, tools, and user interactions
 * **Private Network Architecture:** All services deployed in isolated Hetzner private networks, behind a proxy handling
   load balancing and self-signed certificates — security by design, not by cloud vendor abstraction
+* **YouTube Channel ([`@FinancialBreaker`](https://www.youtube.com/@FinancialBreaker)):** Built through the evolution of
+  my **video AI factory/harness**, which is in constant evolution — applying the same AI-harness automation mindset to
+  video production.
 
 **What's Next**
 
 * **Content Growth:** Deepening the catalog of financial literacy resources for non-experts
-* **Video Content:** Expanding into social media formats — slow pace, no pressure, but consistent
+* **Video AI Factory/Harness:** Continuing to evolve the automated video production pipeline powering
+  [`@FinancialBreaker`](https://www.youtube.com/@FinancialBreaker) — slow pace, no pressure, but consistent
 * **AI Lab:** Fine-tuned SLMs (via Unsloth, served through vLLM) will power new tools and intelligent features
 
 ### 💡 Why This Matters
