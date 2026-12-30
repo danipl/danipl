@@ -199,8 +199,9 @@ environment** that I hope to consolidate into one place eventually.
 
 | Tool                                         | Purpose            | Why                                                                                                                      |
 |----------------------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------|
-| **IntelliJ Ultimate** (with AI subscription) | Primary IDE        | Top-tier inline AI Assistant + all-in-one environment (terminal, database, SSH, Spring, Kubernetes, Docker integrations) |
-| **OpenCode + OhMyOpenCode**                  | Agentic AI         | Run from IntelliJ terminal for unified experience. I use Opencode Go models — excellent performance.                     |
+| **OpenIDEA**                                 | Primary IDE        | Replaced IntelliJ Ultimate — open-source IDE where I am actively contributing.                                           |
+| **Claude Code**                              | Agentic AI         | Autonomous coding workflows and SDLC automation using `sdlc-skills`.                                                     |
+| **OpenCode V2 Desktop + [sdlc-skills](https://github.com/danipl/sdlc-skills)** | Agentic AI | Replaced OpenCode + OhMyOpenCode — desktop experience paired with my SDLC automation skills. I use Opencode Go models — excellent performance. |
 | **Antigravity**                              | Multi-model access | For using Google and Anthropic models in exceptional cases where Anthropic may bring something better.                   |
 
 <img src="./media/workflow/OpenCode.png" alt="OpenCode" height="400">
